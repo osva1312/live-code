@@ -1,0 +1,10 @@
+*{
+    font-family: 'Nunito', sans-serif;
+}
+:root{
+    --dark-custom: #1D242D;
+    --grey-custom: rgb(132,130,128);
+    --accent-custom: #e31A08;
+    --white-custom: rgb(234,238,242);
+
+}
